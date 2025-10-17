@@ -1,0 +1,18 @@
+scrapy
+
+# for s3:// schemes
+botocore
+
+# for scrapinghub collection
+scrapinghub
+
+# testing
+pytest
+pytest-mock
+
+# PEP8 and style
+flake8
+
+# deployment
+twine
+wheel
