@@ -88,6 +88,7 @@ class StartRequestsLoader(BaseLoader):
 class _StartDataIter:
 
     def __init__(self, crawler, spider, store, generator_fn):
+        """TODO: Implement this function"""
         self._crawler = crawler
         self._spider = spider
         self._store = store
